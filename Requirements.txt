@@ -1,0 +1,6 @@
+PyPDF2
+pdfplumber
+pandas
+openpyxl
+pdf2docx
+Pillow
